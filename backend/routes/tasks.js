@@ -35,7 +35,7 @@ router.get('/', async (req, res) => {
 // @desc Create a new task
 router.post('/', async (req, res) => {
   try {
-    const { title, description, priority, status, deadline, subtasks } = req.body;
+    const { title, description, priority, status, deadline, reminderDate, color, subtasks } = req.body;
     
     if (!title) {
       return res.status(400).json({ message: 'Please add a text field' });
@@ -48,6 +48,8 @@ router.post('/', async (req, res) => {
       priority,
       status,
       deadline,
+      reminderDate,
+      color,
       subtasks: subtasks || []
     });
 

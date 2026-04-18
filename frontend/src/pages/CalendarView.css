@@ -1,0 +1,95 @@
+/* Custom Styles for react-calendar to match Tailwind Theme */
+.react-calendar {
+  width: 100% !important;
+  border: none !important;
+  font-family: inherit !important;
+  background: transparent !important;
+}
+
+.react-calendar__navigation button {
+  color: #115e59; /* teal-800 */
+  min-width: 44px;
+  background: none;
+  font-size: 1.125rem;
+  font-weight: bold;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+}
+
+.react-calendar__navigation button:enabled:hover,
+.react-calendar__navigation button:enabled:focus {
+  background-color: #ccfbf1; /* teal-50 */
+}
+
+.react-calendar__month-view__weekdays {
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 0.75em;
+  color: #64748b; /* slate-500 */
+  margin-bottom: 0.5rem;
+}
+
+.react-calendar__month-view__weekdays__weekday abbr {
+  text-decoration: none;
+}
+
+.react-calendar__month-view__days__day {
+  padding: 0.75rem 0.5rem;
+  background: none;
+  border: 0;
+  border-radius: 0.5rem;
+  color: #334155;
+  font-weight: 500;
+  transition: all 0.2s;
+  position: relative;
+  overflow: visible !important;
+}
+
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+  background-color: #f0fdfa !important; /* teal-50 */
+  color: #0f766e !important; /* teal-700 */
+  border-radius: 0.5rem;
+}
+
+.react-calendar__tile--active {
+  background: linear-gradient(to right, #0d9488, #0891b2) !important; /* teal-600 to cyan-600 */
+  color: white !important;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(13, 148, 136, 0.2), 0 2px 4px -1px rgba(13, 148, 136, 0.1);
+}
+
+.react-calendar__tile--now {
+  background: #e0f2fe !important; /* sky-100 */
+  color: #0369a1 !important; /* sky-700 */
+  border-radius: 0.5rem;
+}
+
+.react-calendar__tile--now.react-calendar__tile--active {
+  background: linear-gradient(to right, #0d9488, #0891b2) !important;
+  color: white !important;
+}
+
+.react-calendar__month-view__days__day--neighboringMonth {
+  color: #cbd5e1 !important; /* slate-300 */
+}
+
+/* Custom Dots for reminders */
+.calendar-dot {
+  height: 6px;
+  width: 6px;
+  background-color: #0d9488;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0 1px;
+}
+
+.calendar-dots-container {
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  right: 0;
+}

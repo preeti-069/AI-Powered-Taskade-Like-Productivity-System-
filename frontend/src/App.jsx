@@ -17,6 +17,7 @@ import DashboardLayout from "./components/DashboardLayout";
 import DashboardHome from "./pages/DashboardHome";
 import TeamChat from "./pages/TeamChat";
 import TeamDocuments from "./pages/TeamDocuments";
+import CalendarView from "./pages/CalendarView";
 
 import { AuthProvider } from "./context/AuthContext";
 import { TaskProvider } from "./context/TaskContext";
@@ -64,6 +65,9 @@ function App() {
 
           {/* Profile */}
           <Route path="profile" element={<Profile />} />
+
+          {/* Calendar */}
+          <Route path="calendar" element={<CalendarView />} />
 
         </Route>
 

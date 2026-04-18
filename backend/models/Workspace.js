@@ -1,3 +1,5 @@
+import mongoose from 'mongoose';
+
 const workspaceSchema = new mongoose.Schema({
   name: { type: String, required: true },
   passcode: { type: String, required: true },

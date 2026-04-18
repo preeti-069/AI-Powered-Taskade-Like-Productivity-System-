@@ -12,6 +12,8 @@ const taskSchema = new mongoose.Schema({
   priority: { type: String, enum: ['low', 'medium', 'high'], default: 'medium' },
   status: { type: String, enum: ['todo', 'in-progress', 'done'], default: 'todo' },
   deadline: { type: Date },
+  reminderDate: { type: Date },
+  color: { type: String, default: '#0d9488' }, // Teal 600 default
   subtasks: [subtaskSchema]
 }, { timestamps: true });
 
